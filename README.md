@@ -325,3 +325,6 @@ Este projeto foi desenvolvido como uma aplicação prática para estudar e aplic
 * Engenharia de prompts
 
 O objetivo final é demonstrar como um documento institucional pode ser transformado em uma base de conhecimento consultável por um agente de Inteligência Artificial.
+
+Codigo em Funcionamento
+<img width="1919" height="985" alt="image" src="https://github.com/user-attachments/assets/78ba0996-129a-4aef-ac23-c0019e4b644c" />
